@@ -46,50 +46,43 @@ A full-stack Expense Management System built using React, Node.js, Express.js, a
 # 📸 Screenshots
 
 ## Login Page
+<img width="1917" height="1012" alt="image" src="https://github.com/user-attachments/assets/227da542-dc0d-488d-9100-c51c3e6fc541" />
 
-> Add Login Page Screenshot Here
 
-![Login Page](README/images/login.png)
 
 ---
 
 ## Registration Page
+<img width="1916" height="1020" alt="image" src="https://github.com/user-attachments/assets/746f5826-7468-47ef-8984-37ef69310c2d" />
 
-> Add Registration Page Screenshot Here
 
-![Register Page](README/images/register.png)
 
 ---
 
 ## Dashboard
 
-> Add Dashboard Screenshot Here
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/3a1ec42a-a0c7-4459-8e4e-36cf518cbb4b" />
 
-![Dashboard](README/images/dashboard.png)
+<img width="1917" height="1020" alt="image" src="https://github.com/user-attachments/assets/9231272c-4fb5-4eab-a536-9b3fe8dd4808" />
 
 ---
 
 ## Expense Management
 
-> Add Expenses Page Screenshot Here
+<img width="1895" height="1017" alt="image" src="https://github.com/user-attachments/assets/34beb0e3-2a70-4b7e-8a22-7f0f86189a36" />
 
-![Expenses](README/images/expenses.png)
-
----
 
 ## Budget Management
 
-> Add Budget Page Screenshot Here
+<img width="1917" height="1015" alt="image" src="https://github.com/user-attachments/assets/573069e8-6a7f-4dee-b2f0-83f302267760" />
 
-![Budget](README/images/budget.png)
 
 ---
 
 ## Profile Page
 
-> Add Profile Page Screenshot Here
+<img width="1917" height="1020" alt="image" src="https://github.com/user-attachments/assets/ffcd5672-6089-4453-b0fa-ecd758eb3f09" />
 
-![Profile](README/images/profile.png)
 
 ---
 
@@ -169,7 +162,7 @@ SMART-EXPENSE-TRACKER
 ## Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/smart-expense-tracker.git
+git clone https://github.com/kritikarana06/smart-expense-tracker.git
 
 cd smart-expense-tracker
 ```
@@ -418,9 +411,9 @@ B.Tech Computer Science Engineering
 
 📧 Email: kritikarana006@gmail.com
 
-🔗 LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN_PROFILE
+🔗 LinkedIn: (https://www.linkedin.com/in/kritika-rana-917a27231/)
 
-💻 GitHub: https://github.com/YOUR_GITHUB_USERNAME
+💻 GitHub: https://github.com/kritikarana06
 
 ---
 
